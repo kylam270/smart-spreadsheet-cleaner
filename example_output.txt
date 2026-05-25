@@ -1,0 +1,22 @@
+
+=== AI DATA QUALITY REPORT ===
+
+# Data Quality Report
+
+## OVERVIEW
+
+This dataset contains customer invoice information with four records. The data includes customer contact details (first and last names, email addresses), invoice amounts, and a status field that likely tracks whether invoices are paid, pending, or overdue. This appears to be financial data that would typically feed into billing or accounts receivable processes.
+
+## WHAT WAS FIXED
+
+The automated cleaning process has already resolved several quality issues in your data. The system removed one completely blank row that contained no useful information, and identified and removed one duplicate entry that would have caused double-counting in any financial analysis. Additionally, all text fields have been cleaned up by removing extra spaces that could cause matching problems, and the column headers have been standardised to a consistent format. These fixes mean the dataset is now smaller but more accurate, with four valid records ready for use.
+
+## WHAT NEEDS ATTENTION
+
+There are three remaining issues that require manual correction before this data can be reliably used for financial reporting. First, one record is missing a status value entirely, which means you won't be able to categorise that invoice properly in your reports. Second, row 2 contains an incorrectly formatted email address: "jane.doeATgmail.com" uses "AT" instead of the @ symbol, so any automated emails to this customer will fail to send. Third, row 4 has the text "not a number" in the invoice amount field instead of an actual monetary value, which will prevent any financial calculations or totals from being accurate. Each of these issues needs to be corrected by checking the original source documents or contacting the relevant customer to obtain the correct information.
+
+## DATA QUALITY RATING
+
+**Rating: 6 out of 10.** While the automated cleaning has fixed structural problems, the remaining errors directly affect critical fields needed for financial reporting, and three out of four records contain at least one error that must be corrected before the data can be trusted.
+
+==============================

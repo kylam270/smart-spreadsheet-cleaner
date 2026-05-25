@@ -1,0 +1,7 @@
+First Name ,Last Name,Email,Invoice Amount,Status
+John ,Smith,john.smith@email.com,150.00,Paid
+ Jane,Doe,jane.doeATgmail.com,200.00,Pending
+John ,Smith,john.smith@email.com,150.00,Paid
+,,,,
+Alice,Jones,alice@company.co.uk, 300.00,
+Bob,Taylor,bob.taylor@work.com,not a number,Paid
